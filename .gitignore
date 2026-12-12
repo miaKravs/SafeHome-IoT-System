@@ -1,0 +1,54 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# AWS certificates and private keys
+**/AWS/
+**/certificates/
+**/certificate/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+
+# ModusToolbox generated and downloaded dependencies
+**/mtb_shared/
+**/.metadata/
+
+# Build output
+**/build/
+**/dist/
+**/Debug/
+**/Release/
+
+# Node.js dependencies
+**/node_modules/
+
+# Logs and temporary files
+*.log
+.ninja_log
+npm-debug.log*
+*.tmp
+*.bak
+*.swp
+
+# IDE files
+.vscode/
+.idea/
+**/.settings/
+**/.mtbLaunchConfigs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local firmware credentials and backups
+IoT_System/Wi-Fi_MQTT_Client/configs/mqtt_client_config.h
+IoT_System/Wi-Fi_MQTT_Client/configs/wifi_config.h
+IoT_System/Wi-Fi_MQTT_Client/configs/secrets.h
+*.bak
